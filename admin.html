@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Portfolio admin</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="admin">
+<h2>Portfolio admin</h2><p id="msg" role="status"></p>
+<form id="login" hidden><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" required></label><button>Log in</button></form>
+<div id="panel" hidden>
+<button id="logout">Log out</button>
+<h3>Add or edit photographs</h3>
+<form id="photo">
+<label>Photographs (choose several to add them together)<input name="files" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
+<label>Title<input name="title" required></label><label>Description<textarea name="description"></textarea></label>
+<label>Event name<input name="event_name"></label><label>Date<input name="event_date" type="date"></label>
+<label>Category<select name="category"></select></label>
+<button>Save</button><button type="reset">Clear form</button>
+</form>
+<h3>Replace CV</h3>
+<form id="cv"><label>PDF file<input name="file" type="file" accept="application/pdf" required></label><button>Upload CV</button></form>
+<h3>Your photographs</h3><ul id="list"></ul>
+</div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body></html>
